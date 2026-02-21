@@ -1,0 +1,48 @@
+.App-link {
+  max-width: 400px;
+  margin: 50px auto;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.input-area { display: flex; gap: 5px; }
+
+input {
+  padding: 8px;
+  flex: 1;
+  border: 2px solid #333;
+  border-radius: 4px;
+  outline: none;
+}
+
+button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  background: #333;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover { background: #555; }
+
+ul { list-style: none; padding: 0; margin-top: 15px; }
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  margin: 5px 0;
+  background: #f4f4f4;
+  border-radius: 4px;
+  cursor: grab;
+}
+
+li.done span { text-decoration: line-through; color: #999; }
+
+li span { flex: 1; text-align: left; cursor: pointer; }
+
+li button { padding: 4px 8px; background: red; font-size: 12px; }
+
+li button:hover { background: darkred; }
